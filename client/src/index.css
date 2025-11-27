@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom utilities */
+@layer utilities {
+  .logo {
+    @apply w-24 h-24;
+  }
+  .logo-react {
+    @apply w-24 h-24 transform scale-95;
+  }
+}
+body {
+  @apply bg-gray-50 text-gray-800;
+}
